@@ -8,10 +8,10 @@ import { enviarLeadCapi } from "@/lib/metaCapi";
 const CONTACT_TO = "gestao@slick.com.br";
 /** Must be a verified sender in Resend. Falls back to their shared test address. */
 const CONTACT_FROM = process.env.RESEND_FROM_EMAIL ?? "onboarding@resend.dev";
-// fbclid vai junto das UTMs (só a landing /planejadores envia).
+// fbclid vai junto das UTMs (só as landings /planejadores e /clinicas enviam).
 const UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "fbclid"];
-/** Formulários do administrativo que o site pode usar (landings /site e /planejadores). */
-const FORMULARIOS_PERMITIDOS = new Set([FORM_SLUG, "landing-site", "landing-planejadores"]);
+/** Formulários do administrativo que o site pode usar (landings /site, /planejadores e /clinicas). */
+const FORMULARIOS_PERMITIDOS = new Set([FORM_SLUG, "landing-site", "landing-planejadores", "landing-clinicas"]);
 
 export type ContactState = {
   status: "idle" | "success" | "error";
@@ -62,7 +62,7 @@ async function enviarPorEmail(valores: Record<string, string | string[]>, extras
 }
 
 /**
- * Lead quente (landing /planejadores) pede resposta em minutos: avisa por e-mail
+ * Lead quente (landings /planejadores e /clinicas) pede resposta em minutos: avisa por e-mail
  * na hora, com o link do WhatsApp da pessoa. Não bloqueia nem derruba o envio.
  */
 async function alertarLeadQuente(valores: Record<string, string | string[]>, extras: Record<string, string>) {
@@ -112,7 +112,7 @@ export async function sendContactMessage(
   if (pagina) extras.pagina = pagina;
   for (const [k, v] of Object.entries(utm)) extras[k] = String(v);
 
-  // Com event_id (landing /planejadores), o Lead também vai pela API de Conversões
+  // Com event_id (landings /planejadores e /clinicas), o Lead também vai pela API de Conversões
   // depois da resposta, com o mesmo id do Pixel para o Meta não contar duas vezes.
   const eventId = String(formData.get("_event_id") ?? "");
   const sucesso = (message: string): ContactState => {
