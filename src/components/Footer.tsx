@@ -56,7 +56,7 @@ export default function Footer() {
               </li>
             )}
             <li>
-              <a href="mailto:gestao@slick.com.br" className={link}>gestao@slick.com.br</a>
+              <a href="mailto:gestao@agenciaslick.com.br" className={link}>gestao@agenciaslick.com.br</a>
             </li>
             <li>
               <a href="https://www.instagram.com/agenciaslick/" target="_blank" rel="noreferrer" className={link}>

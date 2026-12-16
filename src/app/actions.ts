@@ -5,7 +5,7 @@ import { Resend } from "resend";
 import { adminUrl, FORM_SLUG } from "@/lib/formulario";
 import { enviarLeadCapi } from "@/lib/metaCapi";
 
-const CONTACT_TO = "gestao@slick.com.br";
+const CONTACT_TO = "gestao@agenciaslick.com.br";
 /** Must be a verified sender in Resend. Falls back to their shared test address. */
 const CONTACT_FROM = process.env.RESEND_FROM_EMAIL ?? "onboarding@resend.dev";
 // fbclid vai junto das UTMs (só as landings /planejadores e /clinicas enviam).
@@ -21,7 +21,7 @@ export type ContactState = {
 
 const ERRO_ENVIO: ContactState = {
   status: "error",
-  message: "Não conseguimos enviar agora. Tenta de novo ou manda um e-mail pra gestao@slick.com.br.",
+  message: "Não conseguimos enviar agora. Tenta de novo ou manda um e-mail pra gestao@agenciaslick.com.br.",
 };
 
 /** Agrupa o FormData: campos repetidos (múltipla escolha) viram lista. */

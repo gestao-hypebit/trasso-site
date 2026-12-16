@@ -179,10 +179,10 @@ export default function Cta({ formulario }: { formulario: FormularioPublico | nu
               </a>
             )}
             <a
-              href="mailto:gestao@slick.com.br"
+              href="mailto:gestao@agenciaslick.com.br"
               className="text-sm font-semibold text-nevoa/70 underline decoration-white/20 underline-offset-4 hover:text-nevoa hover:decoration-lima"
             >
-              gestao@slick.com.br
+              gestao@agenciaslick.com.br
             </a>
           </div>
         </Reveal>

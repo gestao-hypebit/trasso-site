@@ -264,8 +264,8 @@ export function LandingFooter() {
     <footer className="border-t border-white/10 bg-preto px-5 pt-10 pb-28 text-center text-sm text-nevoa/60 sm:px-8">
       <p>Slick — Agência criativa</p>
       <p className="mt-1">
-        <a href="mailto:gestao@slick.com.br" className="hover:text-rosa">
-          gestao@slick.com.br
+        <a href="mailto:gestao@agenciaslick.com.br" className="hover:text-rosa">
+          gestao@agenciaslick.com.br
         </a>
       </p>
     </footer>

@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-const SITE_URL = "https://slick.com.br";
+const SITE_URL = "https://www.agenciaslick.com.br";
 
 export default function robots(): MetadataRoute.Robots {
   return {

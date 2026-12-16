@@ -23,17 +23,17 @@ const marker = Permanent_Marker({
   display: "swap",
 });
 
-const SITE_URL = "https://slick.com.br";
-const SITE_NAME = "Slick";
-const TITLE = "Slick | Sites, Apps e Sistemas";
+const SITE_URL = "https://www.agenciaslick.com.br";
+const SITE_NAME = "Agência Slick";
+const TITLE = "Agência Slick | Criação de Sites, Apps e Sistemas";
 const DESCRIPTION =
-  "Slick: tecnologia e design sob medida pro seu negócio. Sites, sistemas, apps e identidade visual — do primeiro “oi” ao projeto no ar.";
+  "Agência Slick: tecnologia e design sob medida pro seu negócio. Sites, sistemas, apps e identidade visual — do primeiro “oi” ao projeto no ar.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default: TITLE,
-    template: "%s — Slick",
+    template: "%s — Agência Slick",
   },
   description: DESCRIPTION,
   keywords: [
@@ -93,13 +93,14 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
   name: SITE_NAME,
+  alternateName: "Slick",
   legalName: "Slick",
   url: SITE_URL,
   logo: `${SITE_URL}/images/slick/logo-slick-roxo.png`,
   image: `${SITE_URL}/opengraph-image`,
   description: DESCRIPTION,
   slogan: "Tecnologia e design sob medida pro seu negócio",
-  email: "gestao@slick.com.br",
+  email: "gestao@agenciaslick.com.br",
   sameAs: ["https://www.instagram.com/agenciaslick/"],
   address: {
     "@type": "PostalAddress",
