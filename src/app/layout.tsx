@@ -79,6 +79,9 @@ export const metadata: Metadata = {
       "max-video-preview": -1,
     },
   },
+  verification: {
+    other: { "msvalidate.01": "311C03CB9A71E03A5BD020F780D121B2" },
+  },
   formatDetection: {
     telephone: false,
   },
